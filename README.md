@@ -60,6 +60,7 @@
 - [ACP Patchbay](https://github.com/solutionsunity/acp-patchbay) - Unified VS Code client for any agent in the ACP registry, with one permission model, a declared-versus-used capability matrix, parallel sessions, and editor context over a local MCP server.
 - [Pulsar ACP Agent](https://github.com/hovancik/pulsar-acp-agent) - Pulsar package that runs ACP coding agents from a dock panel, with file, selection, and image attachments and inline permission prompts, diffs, and plans.
 - [acp.nvim](https://github.com/brianhuster/acp.nvim) - Early-development ACP client for Neovim 0.12 and later that works with any ACP-compatible agent.
+- [Software Factory](https://github.com/agentrail-co/software-factory) - Local ACP client that runs coding agents in a sandbox and checks their changes offline before human approval.
 
 ## Agent Implementations
 

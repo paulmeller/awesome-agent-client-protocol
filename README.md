@@ -60,6 +60,7 @@
 - [ACP Patchbay](https://github.com/solutionsunity/acp-patchbay) - Unified VS Code client for any agent in the ACP registry, with one permission model, a declared-versus-used capability matrix, parallel sessions, and editor context over a local MCP server.
 - [Pulsar ACP Agent](https://github.com/hovancik/pulsar-acp-agent) - Pulsar package that runs ACP coding agents from a dock panel, with file, selection, and image attachments and inline permission prompts, diffs, and plans.
 - [acp.nvim](https://github.com/brianhuster/acp.nvim) - Early-development ACP client for Neovim 0.12 and later that works with any ACP-compatible agent.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Agent Implementations
 

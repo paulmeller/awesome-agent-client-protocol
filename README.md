@@ -24,6 +24,7 @@
 - [ACP Registry Repository](https://github.com/agentclientprotocol/registry) - Apache-2.0 registry of agents that support user authentication, checked in CI for valid `authMethods`, with a public JSON index and hourly automatic version updates.
 - [Python SDK 1.0.0](https://github.com/agentclientprotocol/python-sdk/releases/tag/1.0.0) - First stable 1.x release of the Python SDK, with v1 bindings tracking `schema-v1.23.0` and experimental v2 bindings, published November 2026.
 - [Client-Provided System Prompts Are Stabilized](https://agentclientprotocol.com/announcements/client-system-prompt-stabilized) - Announcement that the `systemPrompt` field on session setup and the `systemPrompt` session capability are stabilized in ACP v1 and v2, published November 6, 2026.
+- [ACP v2 is available in Preview](https://agentclientprotocol.com/announcements/acp-v2-preview) - Official announcement moving ACP v2 from Draft to Preview with background work, subagents, and replay and retry rules.
 
 ## SDKs
 
@@ -33,6 +34,10 @@
 - [Kotlin SDK](https://agentclientprotocol.com/libraries/kotlin) - Official JVM-targeted Kotlin implementation.
 - [Java SDK](https://github.com/agentclientprotocol/java-sdk) - Official pure-Java implementation for building clients and agents.
 - [Community Libraries](https://agentclientprotocol.com/libraries/community) - Official index of community-maintained ACP libraries for Go, Swift, Crystal, .NET, Dart, and other languages.
+- [Kotlin SDK](https://github.com/agentclientprotocol/kotlin-sdk) - Official Kotlin SDK for the Agent Client Protocol.
+- [acp-go-sdk](https://github.com/coder/acp-go-sdk) - Go SDK by Coder offering typed requests, responses, and helpers for building ACP-compliant agents, clients, and integrations.
+- [use-acp](https://github.com/marimo-team/use-acp) - React hooks from the marimo team for connecting to Agent Client Protocol servers.
+- [acp-components](https://github.com/zvzuola/acp-components) - UI component library for building agentic coding interfaces that communicate over ACP.
 
 ## Editor and Client Implementations
 
@@ -65,6 +70,9 @@
 - [CADground](https://github.com/flatlogic/cadground) - Open-source 3D workspace that runs ACP agents such as Claude Code to inspect real-world scans, take measurements and reconstruct editable CAD.
 - [Meldom](https://meldom.com/acp-agents) - Paid, closed-source desktop app for macOS and Windows that adds agents from the ACP Registry in one click and runs them as chats next to Claude Code, Codex and OpenCode, with approval cards, an isolated workspace per chat, and an iPhone app and Android beta for answering them away from the desk.
 - [Software Factory](https://github.com/agentrail-co/software-factory) - Local ACP client that runs coding agents in a sandbox and checks their changes offline before human approval.
+- [Obsidian Agent Client](https://github.com/RAIT-09/obsidian-agent-client) - Plugin bringing ACP coding agents such as Claude Code, Codex, and Gemini CLI into Obsidian.
+- [Harnss](https://github.com/OpenSource03/harnss) - Open-source desktop client for running multiple ACP coding agents side by side with tool visualization, MCP integrations, and built-in terminal and git.
+- [acp.el](https://github.com/xenodium/acp.el) - Agent Client Protocol implementation in Emacs Lisp.
 
 ## Agent Implementations
 
@@ -89,6 +97,7 @@
 - [acp-llm-adapter](https://github.com/euri10/acp-llm-adapter) - Rust ACP coding-agent harness for DeepSeek, GLM, and Groq, with permission-gated tools and persistent sessions.
 - [Antigravity CLI ACP Support](https://antigravity.google/docs/cli/acp/) - Google Antigravity docs for `agy acp`, which runs Antigravity CLI as an ACP server over stdio for Zed, JetBrains IDEs, Android Studio, Xcode, and other ACP clients.
 - [Kimi Code CLI ACP Support](https://www.kimi.com/code/docs/en/kimi-code-cli/guides/ides) - Kimi Code docs guide to running Kimi Code CLI as an ACP agent with `kimi acp` in Zed and JetBrains IDEs.
+- [muse-acp](https://github.com/BrokkAi/muse-acp) - Dependency-free Rust ACP adapter for using Meta Muse Code in Zed, IntelliJ IDEA, and other JetBrains IDEs.
 
 ## Documentation
 

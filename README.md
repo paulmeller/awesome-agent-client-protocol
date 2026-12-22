@@ -62,8 +62,8 @@
 - [Pulsar ACP Agent](https://github.com/hovancik/pulsar-acp-agent) - Pulsar package that runs ACP coding agents from a dock panel, with file, selection, and image attachments and inline permission prompts, diffs, and plans.
 - [acp.nvim](https://github.com/brianhuster/acp.nvim) - Early-development ACP client for Neovim 0.12 and later that works with any ACP-compatible agent.
 - [Taube](https://github.com/lorenzh/taube) - CLI and skill that starts a subagent in any harness that speaks ACP or can run a CLI, and returns the answer in your terminal.
-
 - [CADground](https://github.com/flatlogic/cadground) - Open-source 3D workspace that runs ACP agents such as Claude Code to inspect real-world scans, take measurements and reconstruct editable CAD.
+- [Meldom](https://meldom.com/acp-agents) - Paid, closed-source desktop app for macOS and Windows that adds agents from the ACP Registry in one click and runs them as chats next to Claude Code, Codex and OpenCode, with approval cards, an isolated workspace per chat, and an iPhone app and Android beta for answering them away from the desk.
 
 ## Agent Implementations
 

@@ -64,6 +64,7 @@
 - [Taube](https://github.com/lorenzh/taube) - CLI and skill that starts a subagent in any harness that speaks ACP or can run a CLI, and returns the answer in your terminal.
 - [CADground](https://github.com/flatlogic/cadground) - Open-source 3D workspace that runs ACP agents such as Claude Code to inspect real-world scans, take measurements and reconstruct editable CAD.
 - [Meldom](https://meldom.com/acp-agents) - Paid, closed-source desktop app for macOS and Windows that adds agents from the ACP Registry in one click and runs them as chats next to Claude Code, Codex and OpenCode, with approval cards, an isolated workspace per chat, and an iPhone app and Android beta for answering them away from the desk.
+- [Software Factory](https://github.com/agentrail-co/software-factory) - Local ACP client that runs coding agents in a sandbox and checks their changes offline before human approval.
 
 ## Agent Implementations
 

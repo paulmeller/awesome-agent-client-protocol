@@ -34,7 +34,6 @@
 - [Kotlin SDK](https://agentclientprotocol.com/libraries/kotlin) - Official JVM-targeted Kotlin implementation.
 - [Java SDK](https://github.com/agentclientprotocol/java-sdk) - Official pure-Java implementation for building clients and agents.
 - [Community Libraries](https://agentclientprotocol.com/libraries/community) - Official index of community-maintained ACP libraries for Go, Swift, Crystal, .NET, Dart, and other languages.
-- [Kotlin SDK](https://github.com/agentclientprotocol/kotlin-sdk) - Official Kotlin SDK for the Agent Client Protocol.
 - [acp-go-sdk](https://github.com/coder/acp-go-sdk) - Go SDK by Coder offering typed requests, responses, and helpers for building ACP-compliant agents, clients, and integrations.
 - [use-acp](https://github.com/marimo-team/use-acp) - React hooks from the marimo team for connecting to Agent Client Protocol servers.
 - [acp-components](https://github.com/zvzuola/acp-components) - UI component library for building agentic coding interfaces that communicate over ACP.

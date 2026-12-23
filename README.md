@@ -73,6 +73,7 @@
 - [Obsidian Agent Client](https://github.com/RAIT-09/obsidian-agent-client) - Plugin bringing ACP coding agents such as Claude Code, Codex, and Gemini CLI into Obsidian.
 - [Harnss](https://github.com/OpenSource03/harnss) - Open-source desktop client for running multiple ACP coding agents side by side with tool visualization, MCP integrations, and built-in terminal and git.
 - [acp.el](https://github.com/xenodium/acp.el) - Agent Client Protocol implementation in Emacs Lisp.
+- [Ferrum](https://github.com/ssc197/ferrum) - Agent-first code editor written in Rust with built-in Claude Code and Codex support through its own Rust Agent Client Protocol client and bridges.
 
 ## Agent Implementations
 
@@ -111,6 +112,8 @@
 - [TypeScript SDK Stable-by-Default Migration Guide](https://github.com/agentclientprotocol/typescript-sdk/blob/main/MIGRATION_STABLE_UNSTABLE.md) - Upgrade guide for the SDK entrypoint split, where the default import uses stable ACP v1 and unstable or v2 draft features need explicit imports.
 - [RFD Updates](https://agentclientprotocol.com/rfds/updates) - Lifecycle log of ACP Requests for Dialog, such as the client-set session titles and session status RFDs that moved to Draft in October 2026.
 - [Agent Extensions via ACP Proxies](https://agentclientprotocol.com/rfds/proxy-chains) - RFD for proxies that sit between a client and an agent, with the `proxy/initialize` and `proxy/successor` messages and a reference conductor implemented in the Rust SDK.
+- [ACP v2 Protocol Overview](https://agentclientprotocol.com/protocol/v2/overview) - Official ACP v2 documentation covering how agents and clients communicate over methods and notifications.
+- [ACP v2 Proposal (RFD)](https://agentclientprotocol.com/rfds/v2/overview) - Tracking RFD collecting the breaking protocol changes proposed for ACP v2.
 
 ## Articles and Guides
 

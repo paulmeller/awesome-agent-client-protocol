@@ -73,6 +73,7 @@
 - [Harnss](https://github.com/OpenSource03/harnss) - Open-source desktop client for running multiple ACP coding agents side by side with tool visualization, MCP integrations, and built-in terminal and git.
 - [acp.el](https://github.com/xenodium/acp.el) - Agent Client Protocol implementation in Emacs Lisp.
 - [Ferrum](https://github.com/ssc197/ferrum) - Agent-first code editor written in Rust with built-in Claude Code and Codex support through its own Rust Agent Client Protocol client and bridges.
+- [Warding](https://warding.dev/acp/) - Mac client for supervised chats with local coding agents, with an ACP adapter guide and dated test results.
 
 ## Agent Implementations
 

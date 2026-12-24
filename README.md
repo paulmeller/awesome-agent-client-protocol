@@ -37,6 +37,7 @@
 - [acp-go-sdk](https://github.com/coder/acp-go-sdk) - Go SDK by Coder offering typed requests, responses, and helpers for building ACP-compliant agents, clients, and integrations.
 - [use-acp](https://github.com/marimo-team/use-acp) - React hooks from the marimo team for connecting to Agent Client Protocol servers.
 - [acp-components](https://github.com/zvzuola/acp-components) - UI component library for building agentic coding interfaces that communicate over ACP.
+- [dsh-ios-runtime](https://github.com/surpaimb/deepseek-harness-ios) - Swift SDK for running DeepSeek Harness inside iOS and iPadOS apps with streaming ACP sessions, MCP tools, and user approvals.
 
 ## Editor and Client Implementations
 
@@ -73,6 +74,8 @@
 - [Harnss](https://github.com/OpenSource03/harnss) - Open-source desktop client for running multiple ACP coding agents side by side with tool visualization, MCP integrations, and built-in terminal and git.
 - [acp.el](https://github.com/xenodium/acp.el) - Agent Client Protocol implementation in Emacs Lisp.
 - [Ferrum](https://github.com/ssc197/ferrum) - Agent-first code editor written in Rust with built-in Claude Code and Codex support through its own Rust Agent Client Protocol client and bridges.
+- [Trek](https://github.com/dokyit/Trek) - Free, open-source native desktop app that runs Claude Code, Codex, OpenCode, Cursor, Copilot, and any ACP agent from one inbox.
+- [dsh-acp-idea](https://github.com/zyggood/dsh-acp-idea) - Native JetBrains IntelliJ IDEA plugin exposing the interactive ACP v1 surface for DeepSeek Harness.
 
 ## Agent Implementations
 
@@ -98,6 +101,8 @@
 - [Antigravity CLI ACP Support](https://antigravity.google/docs/cli/acp/) - Google Antigravity docs for `agy acp`, which runs Antigravity CLI as an ACP server over stdio for Zed, JetBrains IDEs, Android Studio, Xcode, and other ACP clients.
 - [Kimi Code CLI ACP Support](https://www.kimi.com/code/docs/en/kimi-code-cli/guides/ides) - Kimi Code docs guide to running Kimi Code CLI as an ACP agent with `kimi acp` in Zed and JetBrains IDEs.
 - [muse-acp](https://github.com/BrokkAi/muse-acp) - Dependency-free Rust ACP adapter for using Meta Muse Code in Zed, IntelliJ IDEA, and other JetBrains IDEs.
+- [octog](https://github.com/octog/octog) - Native Rust agent runtime with a swappable ACP engine, execution lifecycle management, permissions, and crash recovery.
+- [gemini-web-acp](https://github.com/Ch4nch1/gemini-web-acp) - Node.js and Chrome extension bridge that exposes a logged-in Gemini Web session as a local ACP v1 and MCP coding agent.
 
 ## Documentation
 

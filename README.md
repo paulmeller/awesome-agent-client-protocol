@@ -25,6 +25,9 @@
 - [Python SDK 1.0.0](https://github.com/agentclientprotocol/python-sdk/releases/tag/1.0.0) - First stable 1.x release of the Python SDK, with v1 bindings tracking `schema-v1.23.0` and experimental v2 bindings, published November 2026.
 - [Client-Provided System Prompts Are Stabilized](https://agentclientprotocol.com/announcements/client-system-prompt-stabilized) - Announcement that the `systemPrompt` field on session setup and the `systemPrompt` session capability are stabilized in ACP v1 and v2, published November 6, 2026.
 - [ACP v2 is available in Preview](https://agentclientprotocol.com/announcements/acp-v2-preview) - Official announcement moving ACP v2 from Draft to Preview with background work, subagents, and replay and retry rules.
+- [Authentication Status Is Stabilized](https://agentclientprotocol.com/announcements/auth-status-stabilized) - Announcement that Agents can report whether the user needs to sign in, and which accounts they use, through `auth/status` in ACP v1 and v2, published December 7, 2026.
+- [Session Titles Are Stabilized](https://agentclientprotocol.com/announcements/session-titles-stabilized) - Announcement that clients can rename a session with `session/set_title` without opening it first, in ACP v1 and v2, published December 9, 2026.
+- [Session Options Are Stabilized](https://agentclientprotocol.com/announcements/session-options-stabilized) - Announcement that clients can read a session's config options before it exists and set initial values on session setup, in ACP v1 and v2, published December 15, 2026.
 
 ## SDKs
 
@@ -76,6 +79,8 @@
 - [Ferrum](https://github.com/ssc197/ferrum) - Agent-first code editor written in Rust with built-in Claude Code and Codex support through its own Rust Agent Client Protocol client and bridges.
 - [Trek](https://github.com/dokyit/Trek) - Free, open-source native desktop app that runs Claude Code, Codex, OpenCode, Cursor, Copilot, and any ACP agent from one inbox.
 - [dsh-acp-idea](https://github.com/zyggood/dsh-acp-idea) - Native JetBrains IntelliJ IDEA plugin exposing the interactive ACP v1 surface for DeepSeek Harness.
+- [PiDeck](https://github.com/ayuayue/PiDeck) - Open-source Electron desktop workbench for Pi and DeepSeek Harness coding agent sessions, with an ACP backend that acts as a general client with built-in external CLI presets.
+- [Martty](https://github.com/openma-ai/Martty) - Terminal UI built first for DeepSeek Harness, with a built-in ACP client that can connect to other ACP agents.
 
 ## Agent Implementations
 
@@ -103,6 +108,12 @@
 - [muse-acp](https://github.com/BrokkAi/muse-acp) - Dependency-free Rust ACP adapter for using Meta Muse Code in Zed, IntelliJ IDEA, and other JetBrains IDEs.
 - [octog](https://github.com/octog/octog) - Native Rust agent runtime with a swappable ACP engine, execution lifecycle management, permissions, and crash recovery.
 - [gemini-web-acp](https://github.com/Ch4nch1/gemini-web-acp) - Node.js and Chrome extension bridge that exposes a logged-in Gemini Web session as a local ACP v1 and MCP coding agent.
+- [pi-acp](https://github.com/svkozak/pi-acp) - ACP adapter that speaks ACP JSON-RPC over stdio to clients such as Zed and drives the Pi coding agent through `pi --mode rpc`.
+- [Ada](https://github.com/miantiao-me/ada) - Headless agent for terminals, editors, and CI, shipped as one Go binary, that runs as an ACP agent with `ada acp` and supports ACP v1 and the v2 preview.
+- [zcode-acp](https://github.com/william0wang/zcode-acp) - Standalone ACP server that bridges the headless ZCode app-server to ACP editors such as Zed and JetBrains IDEs.
+- [amp-acp](https://github.com/tao12345666333/amp-acp) - ACP adapter for using Amp from any ACP client, negotiating ACP v1 or the experimental ACP v2 draft, and listed in the ACP Registry.
+- [glm-acp-agent](https://github.com/natchster/glm-acp-agent) - TypeScript ACP agent that uses Z.AI GLM models as its reasoning core and connects to ACP clients over stdio with streaming and file, terminal, and web tools.
+- [letta-acp](https://github.com/letta-ai/letta-acp) - ACP adapter that exposes a stateful Letta agent over stdio so ACP clients such as Zed, JetBrains, and marimo can drive it.
 
 ## Documentation
 

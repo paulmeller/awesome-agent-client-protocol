@@ -41,6 +41,8 @@
 - [use-acp](https://github.com/marimo-team/use-acp) - React hooks from the marimo team for connecting to Agent Client Protocol servers.
 - [acp-components](https://github.com/zvzuola/acp-components) - UI component library for building agentic coding interfaces that communicate over ACP.
 - [dsh-ios-runtime](https://github.com/surpaimb/deepseek-harness-ios) - Swift SDK for running DeepSeek Harness inside iOS and iPadOS apps with streaming ACP sessions, MCP tools, and user approvals.
+- [ACP Dart](https://github.com/SkrOYC/acp-dart) - Dart SDK for building ACP agents and clients over newline-delimited JSON, HTTP with server-sent events, and WebSockets.
+- [AgentSDK.nvim](https://github.com/olimorris/agentsdk.nvim) - Lua library that lets Neovim plugins connect to language models over HTTP and to agents over ACP.
 
 ## Editor and Client Implementations
 
@@ -81,6 +83,9 @@
 - [dsh-acp-idea](https://github.com/zyggood/dsh-acp-idea) - Native JetBrains IntelliJ IDEA plugin exposing the interactive ACP v1 surface for DeepSeek Harness.
 - [PiDeck](https://github.com/ayuayue/PiDeck) - Open-source Electron desktop workbench for Pi and DeepSeek Harness coding agent sessions, with an ACP backend that acts as a general client with built-in external CLI presets.
 - [Martty](https://github.com/openma-ai/Martty) - Terminal UI built first for DeepSeek Harness, with a built-in ACP client that can connect to other ACP agents.
+- [Lody](https://github.com/LodyAI/Lody) - Open-source desktop and mobile workspace that runs coding agents, including agents from the ACP Registry, in parallel Git worktrees.
+- [Ferngeist](https://github.com/arafatamim/Ferngeist) - Native Android app for driving coding agents that speak ACP.
+- [ACPBox](https://github.com/EvilFreelancer/acpbox) - OpenAI-compatible HTTP gateway that translates chat and Responses API requests into calls to an ACP agent over stdio.
 
 ## Agent Implementations
 
@@ -114,6 +119,7 @@
 - [amp-acp](https://github.com/tao12345666333/amp-acp) - ACP adapter for using Amp from any ACP client, negotiating ACP v1 or the experimental ACP v2 draft, and listed in the ACP Registry.
 - [glm-acp-agent](https://github.com/natchster/glm-acp-agent) - TypeScript ACP agent that uses Z.AI GLM models as its reasoning core and connects to ACP clients over stdio with streaming and file, terminal, and web tools.
 - [letta-acp](https://github.com/letta-ai/letta-acp) - ACP adapter that exposes a stateful Letta agent over stdio so ACP clients such as Zed, JetBrains, and marimo can drive it.
+- [Coddy](https://github.com/coddy-project/coddy-agent) - General-purpose agent distributed as a single Go binary, with an ACP server that lets editors connect through `coddy acp`.
 
 ## Documentation
 
@@ -129,6 +135,7 @@
 - [Agent Extensions via ACP Proxies](https://agentclientprotocol.com/rfds/proxy-chains) - RFD for proxies that sit between a client and an agent, with the `proxy/initialize` and `proxy/successor` messages and a reference conductor implemented in the Rust SDK.
 - [ACP v2 Protocol Overview](https://agentclientprotocol.com/protocol/v2/overview) - Official ACP v2 documentation covering how agents and clients communicate over methods and notifications.
 - [ACP v2 Proposal (RFD)](https://agentclientprotocol.com/rfds/v2/overview) - Tracking RFD collecting the breaking protocol changes proposed for ACP v2.
+- [ACP Testing](https://agentclientprotocol.com/libraries/testing) - Official documentation for the experimental Test Compatibility Kit, which checks ACP agent implementations against protocol requirements.
 
 ## Articles and Guides
 

@@ -102,7 +102,7 @@ Additional rules:
 - Current sections, in order: Official Resources, SDKs, Editor and Client Implementations, Agent Implementations, Documentation, Articles and Guides, Related Protocols. New categories are welcome if a resource doesn't fit any existing one and there are enough real entries to justify a new section — don't create a section for a single item.
 - If you add a new section, also add a corresponding entry to the "Contents" table of contents at the top of the README, in the same position as the new section.
 - Add new items at the BOTTOM of the appropriate section.
-- Never remove existing items.
+- Never remove existing items, even if a link looks dead or a project looks stale. Report it as a removal candidate for the repository maintainer, who alone decides: give the URL, the date, what you checked and the result, in the assessment's `rationale` text or in the PR description. A 403, 429 or timeout alone does not show a link is dead.
 - No License section in the README.
 - Top description describes the subject, not the list.
 - Table of contents section must be named "Contents".

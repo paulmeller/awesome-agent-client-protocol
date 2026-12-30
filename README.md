@@ -43,6 +43,8 @@
 - [dsh-ios-runtime](https://github.com/surpaimb/deepseek-harness-ios) - Swift SDK for running DeepSeek Harness inside iOS and iPadOS apps with streaming ACP sessions, MCP tools, and user approvals.
 - [ACP Dart](https://github.com/SkrOYC/acp-dart) - Dart SDK for building ACP agents and clients over newline-delimited JSON, HTTP with server-sent events, and WebSockets.
 - [AgentSDK.nvim](https://github.com/olimorris/agentsdk.nvim) - Lua library that lets Neovim plugins connect to language models over HTTP and to agents over ACP.
+- [SwiftACP](https://github.com/Cocoanetics/SwiftACP) - Swift library for building ACP clients and exposing Swift apps or command-line tools as ACP agents.
+- [ACPex](https://github.com/lostbean/acpex) - Elixir library built on OTP for creating ACP clients and agents that communicate over stdio.
 
 ## Editor and Client Implementations
 
@@ -86,6 +88,8 @@
 - [Lody](https://github.com/LodyAI/Lody) - Open-source desktop and mobile workspace that runs coding agents, including agents from the ACP Registry, in parallel Git worktrees.
 - [Ferngeist](https://github.com/arafatamim/Ferngeist) - Native Android app for driving coding agents that speak ACP.
 - [ACPBox](https://github.com/EvilFreelancer/acpbox) - OpenAI-compatible HTTP gateway that translates chat and Responses API requests into calls to an ACP agent over stdio.
+- [Redstart](https://github.com/bradwestness/redstart) - Web, iOS, iPadOS, and Android clients for talking to local ACP agents over a private Tailscale network, with the Android app in closed beta.
+- [Flarness](https://github.com/sb-dor/Flarness) - Desktop workspace for Flutter development that drives Claude Code, Codex, and Gemini CLI over ACP.
 
 ## Agent Implementations
 
@@ -120,6 +124,7 @@
 - [glm-acp-agent](https://github.com/natchster/glm-acp-agent) - TypeScript ACP agent that uses Z.AI GLM models as its reasoning core and connects to ACP clients over stdio with streaming and file, terminal, and web tools.
 - [letta-acp](https://github.com/letta-ai/letta-acp) - ACP adapter that exposes a stateful Letta agent over stdio so ACP clients such as Zed, JetBrains, and marimo can drive it.
 - [Coddy](https://github.com/coddy-project/coddy-agent) - General-purpose agent distributed as a single Go binary, with an ACP server that lets editors connect through `coddy acp`.
+- [Localix CLI](https://github.com/localixai/localix-cli) - Lightweight Rust coding agent for the terminal, editors, and CI that works with ACP clients through `llx acp`.
 
 ## Documentation
 
@@ -156,6 +161,7 @@
 - [Nanocoder v1.32.0: ACP Matures](https://nanocollective.org/blog/nanocoder-v1320-acp-matures-a-ci-gate-browser-and-voice-134) - Nano Collective release post on Nanocoder's ACP agent gaining editor-supplied MCP servers per session, `_`-prefixed extension methods, and per-session provider and model.
 - [Mini Me v1.0.6: Custom ACP Extensions](https://mini-me.org/p/20261111-mm-v1-0-6) - k33g release post on letting the ACP client lend its own functions to the Mini Me agent as tools, alongside a native Kronk provider.
 - [Lessons from Putting 14 Coding-Agent CLIs Behind One Interface](https://dev.to/tesseract_app/lessons-from-putting-14-coding-agent-clis-behind-one-interface-gch) - Tesseract write-up on a desktop app where twelve of fourteen agent CLIs share one ACP backend, and where it hosts its own MCP tools to cover what ACP lacks.
+- [Using Snowflake CoCo from Obsidian: How ACP Works and What I Observed in Practice](https://dev.to/xtatsux/using-snowflake-coco-from-obsidian-how-acp-works-and-what-i-observed-in-practice-172p) - Practical walkthrough of connecting Obsidian to Snowflake's coding agent through ACP, including observations of its protocol responses.
 
 ## Related Protocols
 

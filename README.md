@@ -98,6 +98,7 @@
 - [Antigravity CLI ACP Support](https://antigravity.google/docs/cli/acp/) - Google Antigravity docs for `agy acp`, which runs Antigravity CLI as an ACP server over stdio for Zed, JetBrains IDEs, Android Studio, Xcode, and other ACP clients.
 - [Kimi Code CLI ACP Support](https://www.kimi.com/code/docs/en/kimi-code-cli/guides/ides) - Kimi Code docs guide to running Kimi Code CLI as an ACP agent with `kimi acp` in Zed and JetBrains IDEs.
 - [muse-acp](https://github.com/BrokkAi/muse-acp) - Dependency-free Rust ACP adapter for using Meta Muse Code in Zed, IntelliJ IDEA, and other JetBrains IDEs.
+- [omp-mistral-acp](https://github.com/bihius/omp-mistral-acp) - Single-file Oh My Pi (`omp`) provider adapter for `vibe-acp` with loopback HTTP MCP tool bridging and subagent session isolation.
 
 ## Documentation
 

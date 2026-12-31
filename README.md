@@ -25,6 +25,9 @@
 - [Python SDK 1.0.0](https://github.com/agentclientprotocol/python-sdk/releases/tag/1.0.0) - First stable 1.x release of the Python SDK, with v1 bindings tracking `schema-v1.23.0` and experimental v2 bindings, published November 2026.
 - [Client-Provided System Prompts Are Stabilized](https://agentclientprotocol.com/announcements/client-system-prompt-stabilized) - Announcement that the `systemPrompt` field on session setup and the `systemPrompt` session capability are stabilized in ACP v1 and v2, published November 6, 2026.
 - [ACP v2 is available in Preview](https://agentclientprotocol.com/announcements/acp-v2-preview) - Official announcement moving ACP v2 from Draft to Preview with background work, subagents, and replay and retry rules.
+- [Authentication Status Is Stabilized](https://agentclientprotocol.com/announcements/auth-status-stabilized) - Announcement that Agents can report whether the user needs to sign in, and which accounts they use, through `auth/status` in ACP v1 and v2, published December 7, 2026.
+- [Session Titles Are Stabilized](https://agentclientprotocol.com/announcements/session-titles-stabilized) - Announcement that clients can rename a session with `session/set_title` without opening it first, in ACP v1 and v2, published December 9, 2026.
+- [Session Options Are Stabilized](https://agentclientprotocol.com/announcements/session-options-stabilized) - Announcement that clients can read a session's config options before it exists and set initial values on session setup, in ACP v1 and v2, published December 15, 2026.
 
 ## SDKs
 
@@ -37,6 +40,11 @@
 - [acp-go-sdk](https://github.com/coder/acp-go-sdk) - Go SDK by Coder offering typed requests, responses, and helpers for building ACP-compliant agents, clients, and integrations.
 - [use-acp](https://github.com/marimo-team/use-acp) - React hooks from the marimo team for connecting to Agent Client Protocol servers.
 - [acp-components](https://github.com/zvzuola/acp-components) - UI component library for building agentic coding interfaces that communicate over ACP.
+- [dsh-ios-runtime](https://github.com/surpaimb/deepseek-harness-ios) - Swift SDK for running DeepSeek Harness inside iOS and iPadOS apps with streaming ACP sessions, MCP tools, and user approvals.
+- [ACP Dart](https://github.com/SkrOYC/acp-dart) - Dart SDK for building ACP agents and clients over newline-delimited JSON, HTTP with server-sent events, and WebSockets.
+- [AgentSDK.nvim](https://github.com/olimorris/agentsdk.nvim) - Lua library that lets Neovim plugins connect to language models over HTTP and to agents over ACP.
+- [SwiftACP](https://github.com/Cocoanetics/SwiftACP) - Swift library for building ACP clients and exposing Swift apps or command-line tools as ACP agents.
+- [ACPex](https://github.com/lostbean/acpex) - Elixir library built on OTP for creating ACP clients and agents that communicate over stdio.
 
 ## Editor and Client Implementations
 
@@ -73,6 +81,15 @@
 - [Harnss](https://github.com/OpenSource03/harnss) - Open-source desktop client for running multiple ACP coding agents side by side with tool visualization, MCP integrations, and built-in terminal and git.
 - [acp.el](https://github.com/xenodium/acp.el) - Agent Client Protocol implementation in Emacs Lisp.
 - [Ferrum](https://github.com/ssc197/ferrum) - Agent-first code editor written in Rust with built-in Claude Code and Codex support through its own Rust Agent Client Protocol client and bridges.
+- [Trek](https://github.com/dokyit/Trek) - Free, open-source native desktop app that runs Claude Code, Codex, OpenCode, Cursor, Copilot, and any ACP agent from one inbox.
+- [dsh-acp-idea](https://github.com/zyggood/dsh-acp-idea) - Native JetBrains IntelliJ IDEA plugin exposing the interactive ACP v1 surface for DeepSeek Harness.
+- [PiDeck](https://github.com/ayuayue/PiDeck) - Open-source Electron desktop workbench for Pi and DeepSeek Harness coding agent sessions, with an ACP backend that acts as a general client with built-in external CLI presets.
+- [Martty](https://github.com/openma-ai/Martty) - Terminal UI built first for DeepSeek Harness, with a built-in ACP client that can connect to other ACP agents.
+- [Lody](https://github.com/LodyAI/Lody) - Open-source desktop and mobile workspace that runs coding agents, including agents from the ACP Registry, in parallel Git worktrees.
+- [Ferngeist](https://github.com/arafatamim/Ferngeist) - Native Android app for driving coding agents that speak ACP.
+- [ACPBox](https://github.com/EvilFreelancer/acpbox) - OpenAI-compatible HTTP gateway that translates chat and Responses API requests into calls to an ACP agent over stdio.
+- [Redstart](https://github.com/bradwestness/redstart) - Web, iOS, iPadOS, and Android clients for talking to local ACP agents over a private Tailscale network, with the Android app in closed beta.
+- [Flarness](https://github.com/sb-dor/Flarness) - Desktop workspace for Flutter development that drives Claude Code, Codex, and Gemini CLI over ACP.
 
 ## Agent Implementations
 
@@ -98,6 +115,16 @@
 - [Antigravity CLI ACP Support](https://antigravity.google/docs/cli/acp/) - Google Antigravity docs for `agy acp`, which runs Antigravity CLI as an ACP server over stdio for Zed, JetBrains IDEs, Android Studio, Xcode, and other ACP clients.
 - [Kimi Code CLI ACP Support](https://www.kimi.com/code/docs/en/kimi-code-cli/guides/ides) - Kimi Code docs guide to running Kimi Code CLI as an ACP agent with `kimi acp` in Zed and JetBrains IDEs.
 - [muse-acp](https://github.com/BrokkAi/muse-acp) - Dependency-free Rust ACP adapter for using Meta Muse Code in Zed, IntelliJ IDEA, and other JetBrains IDEs.
+- [octog](https://github.com/octog/octog) - Native Rust agent runtime with a swappable ACP engine, execution lifecycle management, permissions, and crash recovery.
+- [gemini-web-acp](https://github.com/Ch4nch1/gemini-web-acp) - Node.js and Chrome extension bridge that exposes a logged-in Gemini Web session as a local ACP v1 and MCP coding agent.
+- [pi-acp](https://github.com/svkozak/pi-acp) - ACP adapter that speaks ACP JSON-RPC over stdio to clients such as Zed and drives the Pi coding agent through `pi --mode rpc`.
+- [Ada](https://github.com/miantiao-me/ada) - Headless agent for terminals, editors, and CI, shipped as one Go binary, that runs as an ACP agent with `ada acp` and supports ACP v1 and the v2 preview.
+- [zcode-acp](https://github.com/william0wang/zcode-acp) - Standalone ACP server that bridges the headless ZCode app-server to ACP editors such as Zed and JetBrains IDEs.
+- [amp-acp](https://github.com/tao12345666333/amp-acp) - ACP adapter for using Amp from any ACP client, negotiating ACP v1 or the experimental ACP v2 draft, and listed in the ACP Registry.
+- [glm-acp-agent](https://github.com/natchster/glm-acp-agent) - TypeScript ACP agent that uses Z.AI GLM models as its reasoning core and connects to ACP clients over stdio with streaming and file, terminal, and web tools.
+- [letta-acp](https://github.com/letta-ai/letta-acp) - ACP adapter that exposes a stateful Letta agent over stdio so ACP clients such as Zed, JetBrains, and marimo can drive it.
+- [Coddy](https://github.com/coddy-project/coddy-agent) - General-purpose agent distributed as a single Go binary, with an ACP server that lets editors connect through `coddy acp`.
+- [Localix CLI](https://github.com/localixai/localix-cli) - Lightweight Rust coding agent for the terminal, editors, and CI that works with ACP clients through `llx acp`.
 
 ## Documentation
 
@@ -113,6 +140,7 @@
 - [Agent Extensions via ACP Proxies](https://agentclientprotocol.com/rfds/proxy-chains) - RFD for proxies that sit between a client and an agent, with the `proxy/initialize` and `proxy/successor` messages and a reference conductor implemented in the Rust SDK.
 - [ACP v2 Protocol Overview](https://agentclientprotocol.com/protocol/v2/overview) - Official ACP v2 documentation covering how agents and clients communicate over methods and notifications.
 - [ACP v2 Proposal (RFD)](https://agentclientprotocol.com/rfds/v2/overview) - Tracking RFD collecting the breaking protocol changes proposed for ACP v2.
+- [ACP Testing](https://agentclientprotocol.com/libraries/testing) - Official documentation for the experimental Test Compatibility Kit, which checks ACP agent implementations against protocol requirements.
 
 ## Articles and Guides
 
@@ -133,6 +161,7 @@
 - [Nanocoder v1.32.0: ACP Matures](https://nanocollective.org/blog/nanocoder-v1320-acp-matures-a-ci-gate-browser-and-voice-134) - Nano Collective release post on Nanocoder's ACP agent gaining editor-supplied MCP servers per session, `_`-prefixed extension methods, and per-session provider and model.
 - [Mini Me v1.0.6: Custom ACP Extensions](https://mini-me.org/p/20261111-mm-v1-0-6) - k33g release post on letting the ACP client lend its own functions to the Mini Me agent as tools, alongside a native Kronk provider.
 - [Lessons from Putting 14 Coding-Agent CLIs Behind One Interface](https://dev.to/tesseract_app/lessons-from-putting-14-coding-agent-clis-behind-one-interface-gch) - Tesseract write-up on a desktop app where twelve of fourteen agent CLIs share one ACP backend, and where it hosts its own MCP tools to cover what ACP lacks.
+- [Using Snowflake CoCo from Obsidian: How ACP Works and What I Observed in Practice](https://dev.to/xtatsux/using-snowflake-coco-from-obsidian-how-acp-works-and-what-i-observed-in-practice-172p) - Practical walkthrough of connecting Obsidian to Snowflake's coding agent through ACP, including observations of its protocol responses.
 
 ## Related Protocols
 

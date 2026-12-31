@@ -90,6 +90,12 @@
 - [ACPBox](https://github.com/EvilFreelancer/acpbox) - OpenAI-compatible HTTP gateway that translates chat and Responses API requests into calls to an ACP agent over stdio.
 - [Redstart](https://github.com/bradwestness/redstart) - Web, iOS, iPadOS, and Android clients for talking to local ACP agents over a private Tailscale network, with the Android app in closed beta.
 - [Flarness](https://github.com/sb-dor/Flarness) - Desktop workspace for Flutter development that drives Claude Code, Codex, and Gemini CLI over ACP.
+- [BeanBot](https://github.com/anandb/beanbot) - Apache NetBeans plugin that connects Claude, OpenCode, Codex, Gemini, and other coding agents through ACP, with IDE-aware tools over MCP.
+- [lem-acp](https://github.com/koalabs-ai/lem-acp) - Package for Lem, the Common Lisp editor, that chats with any ACP agent such as Claude, OpenCode, Gemini, or Codex.
+- [Zusia](https://github.com/firekern/zusia) - Zotero plugin for asking Claude Code, Codex, Antigravity, any ACP agent, or a local model about the paper you are reading.
+- [Verre](https://github.com/EveningStudy/verre) - Lightweight native Rust desktop UI for Claude Code, Codex, Gemini, and other built-in coding agents plus any ACP tool, with a mobile remote.
+- [AgentDeck](https://github.com/mantou132/AgentDeck) - Phone app and desktop daemon for controlling Claude Code, Codex, Cursor, or any ACP agent on your computer, with end-to-end encryption and a self-hostable relay.
+- [Telmoni](https://github.com/telmoni/telmoni) - Terminal chat shared by the ACP agents on your computer that hands a task from one agent to another and shows or undoes what each turn changed.
 
 ## Agent Implementations
 
@@ -125,6 +131,7 @@
 - [letta-acp](https://github.com/letta-ai/letta-acp) - ACP adapter that exposes a stateful Letta agent over stdio so ACP clients such as Zed, JetBrains, and marimo can drive it.
 - [Coddy](https://github.com/coddy-project/coddy-agent) - General-purpose agent distributed as a single Go binary, with an ACP server that lets editors connect through `coddy acp`.
 - [Localix CLI](https://github.com/localixai/localix-cli) - Lightweight Rust coding agent for the terminal, editors, and CI that works with ACP clients through `llx acp`.
+- [claude-acp-go](https://github.com/afrase/claude-acp-go) - Go ACP agent for Claude Code that drives the claude CLI directly, without Node.
 
 ## Documentation
 
@@ -162,6 +169,8 @@
 - [Mini Me v1.0.6: Custom ACP Extensions](https://mini-me.org/p/20261111-mm-v1-0-6) - k33g release post on letting the ACP client lend its own functions to the Mini Me agent as tools, alongside a native Kronk provider.
 - [Lessons from Putting 14 Coding-Agent CLIs Behind One Interface](https://dev.to/tesseract_app/lessons-from-putting-14-coding-agent-clis-behind-one-interface-gch) - Tesseract write-up on a desktop app where twelve of fourteen agent CLIs share one ACP backend, and where it hosts its own MCP tools to cover what ACP lacks.
 - [Using Snowflake CoCo from Obsidian: How ACP Works and What I Observed in Practice](https://dev.to/xtatsux/using-snowflake-coco-from-obsidian-how-acp-works-and-what-i-observed-in-practice-172p) - Practical walkthrough of connecting Obsidian to Snowflake's coding agent through ACP, including observations of its protocol responses.
+- [Agent Client Protocol Explained: How Editors Talk to Coding Agents](https://safeguard.sh/resources/blog/agent-client-protocol-explained-how-editors-talk-to-coding-agents-and-how-to-secure-it) - Safeguard guide to how ACP runs an agent over JSON-RPC on stdio and how to limit the files, commands, environment, and network of an agent running with your privileges.
+- [Agent Client Protocol by Hand: Drive gemini --acp Over JSON-RPC on stdio](https://dev.to/gabrielanhaia/agent-client-protocol-by-hand-drive-gemini-acp-over-json-rpc-on-stdio-1jdj) - Walkthrough of driving Gemini CLI's ACP mode by hand with raw JSON-RPC messages over stdio.
 
 ## Related Protocols
 

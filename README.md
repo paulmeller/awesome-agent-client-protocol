@@ -96,6 +96,9 @@
 - [Verre](https://github.com/EveningStudy/verre) - Lightweight native Rust desktop UI for Claude Code, Codex, Gemini, and other built-in coding agents plus any ACP tool, with a mobile remote.
 - [AgentDeck](https://github.com/mantou132/AgentDeck) - Phone app and desktop daemon for controlling Claude Code, Codex, Cursor, or any ACP agent on your computer, with end-to-end encryption and a self-hostable relay.
 - [Telmoni](https://github.com/telmoni/telmoni) - Terminal chat shared by the ACP agents on your computer that hands a task from one agent to another and shows or undoes what each turn changed.
+- [Localix Code](https://github.com/localixai/localix-code) - MIT-licensed app that runs Claude Code, Codex, Antigravity, or any ACP agent on your own computers, with access from a browser, Android, and VS Code.
+- [Helix by toolsmith-dev](https://github.com/toolsmith-dev/helix) - Open-source Rust desktop control plane that runs custom ACP agents and 15 built-in ACP presets, with a self-hosted server and mobile web app.
+- [rex-pack](https://github.com/boundsj/rex-pack) - CLI and agent skill that delegates work to coding agents in separate Rex panes, driving Grok Build, OpenCode, and Antigravity CLI over ACP.
 
 ## Agent Implementations
 
@@ -132,6 +135,8 @@
 - [Coddy](https://github.com/coddy-project/coddy-agent) - General-purpose agent distributed as a single Go binary, with an ACP server that lets editors connect through `coddy acp`.
 - [Localix CLI](https://github.com/localixai/localix-cli) - Lightweight Rust coding agent for the terminal, editors, and CI that works with ACP clients through `llx acp`.
 - [claude-acp-go](https://github.com/afrase/claude-acp-go) - Go ACP agent for Claude Code that drives the claude CLI directly, without Node.
+- [Crush](https://github.com/charmbracelet/crush) - Charm's terminal coding agent, which editors such as Zed and JetBrains IDEs can run over ACP with the same tools, permissions, and sessions.
+- [zpi](https://github.com/syuchua/zpi) - Experimental native Zig terminal coding agent with an ACP v1 mode for editors such as Zed, including model selection, streaming, and permission prompts.
 
 ## Documentation
 
@@ -148,6 +153,7 @@
 - [ACP v2 Protocol Overview](https://agentclientprotocol.com/protocol/v2/overview) - Official ACP v2 documentation covering how agents and clients communicate over methods and notifications.
 - [ACP v2 Proposal (RFD)](https://agentclientprotocol.com/rfds/v2/overview) - Tracking RFD collecting the breaking protocol changes proposed for ACP v2.
 - [ACP Testing](https://agentclientprotocol.com/libraries/testing) - Official documentation for the experimental Test Compatibility Kit, which checks ACP agent implementations against protocol requirements.
+- [Run External AI Agents in the Unreal Assistant Panel](https://dev.epicgames.com/documentation/fortnite/run-external-ai-agents-in-the-unreal-assistant-panel-in-fortnite) - Epic Games documentation on running Claude Code, Codex, Cursor, and OpenCode over ACP in Unreal Editor for Fortnite.
 
 ## Articles and Guides
 
